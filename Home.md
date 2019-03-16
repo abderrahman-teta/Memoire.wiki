@@ -19,6 +19,6 @@ for **backend** :
 
 what you need to run it in your server or local machine : 
 - node js [Dwonload](https://nodejs.org/en/) LTS
-- mongodb [Download ](https://www.mongodb.com/download-center/community) or useing mlab or mongodb atlas
+- mongodb [Download ](https://www.mongodb.com/download-center/community) or useing mlab or mongodb atlas (cloud-hosted mongodb)
 
 
