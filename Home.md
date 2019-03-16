@@ -21,4 +21,11 @@ what you need to run it in your server or local machine :
 - node js [Dwonload](https://nodejs.org/en/) LTS
 - mongodb [Download ](https://www.mongodb.com/download-center/community) or useing mlab or mongodb atlas (cloud-hosted mongodb)
 
+***
 
+
+After that navigate to graduate_project folder and run this command in terminal :
+`npm install`
+then : 
+`npm start`
+in the end go to [webapp](http://localhost:3000)
