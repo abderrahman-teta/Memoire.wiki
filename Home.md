@@ -24,8 +24,12 @@ what you need to run it in your server or local machine :
 ***
 
 
-After that navigate to graduate_project folder and run this command in terminal :
+After that navigate to graduate_project folder and run this command in terminal 👍 
+
 `npm install`
+
 then : 
+
 `npm start`
-in the end go to [webapp](http://localhost:3000)
+
+in the end go to [webapp](http://localhost:3000) 💯 
