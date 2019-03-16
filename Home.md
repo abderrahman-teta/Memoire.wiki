@@ -10,7 +10,7 @@ for **frontend** :
 ***
 
 for **backend** : 
-- javascript using node js envirment
+- javascript using node js environment
 - express framwork
 - Mongodb for database
 
